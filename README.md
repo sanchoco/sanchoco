@@ -1,22 +1,108 @@
-![header](https://capsule-render.vercel.app/api?type=Waving&color=gradient&height=200&section=header&reversal=true&text=SangGyun%20Cho&fontSize=80&animation=twinkling)
-
-<h3 align="center">Hi there 👋</h3>
-<p align="center">
-I'm Node.js Back-end developer. 🖥 <br>
-</p>
-
-
-<h3 align=center>✨ Tech Stack</h3>
-<div align=center style="display:flex">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=NestJS&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white"/>
+<div align="center">
+  <h1>SangGyun Cho</h1>
+  <p><strong>Backend &amp; Blockchain Engineer</strong></p>
+  <p>TypeScript · Node.js · EVM · Aptos</p>
+  <p>
+    <a href="mailto:jsg3600@naver.com"><img src="https://img.shields.io/badge/Email-jsg3600%40naver.com-334155?style=flat-square" alt="Email" /></a>
+    <a href="https://github.com/sanchoco"><img src="https://img.shields.io/badge/GitHub-sanchoco-181717?style=flat-square&amp;logo=github" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/sanggyun-cho-51aa32213/"><img src="https://img.shields.io/badge/LinkedIn-SangGyun_Cho-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  </p>
 </div>
+
+---
+
+## About
+
+Backend and blockchain engineer with five years of experience in transaction processing, data pipelines, DeFi, wallets, reward systems, and smart contracts. I mainly work with TypeScript and Node.js across EVM and Aptos.
+
+| **5 years** | **1M wallets** | **Hundreds of events/s** |
+| :---: | :---: | :---: |
+| Backend & blockchain engineering | RewardyWallet scale | KLAYswap indexer |
+
+## Experience
+
+### Chainwith — Backend Engineer
+
+*Jan 2025 – Jul 2026*
+
+- Migrated RewardyWallet from Kaia (EVM) to Aptos (Move) and launched the new version within two months.
+- Reworked a point system handling more than 100 writes per second with Redis write-back, Lua, and distributed locking; operated it for about a year without a recurrence of the previous outage issue.
+
+### Ozys — Backend Engineer
+
+*May 2023 – Dec 2024*
+
+- Built APIs and indexers for [KLAYswap](https://klayswap.com), processing hundreds of blockchain transactions and events per second.
+- Reimplemented V2 and V3 swap calculations in TypeScript and designed a reusable indexer with recovery and batched database writes.
+
+### Fingerlabs — Backend and Smart Contract Engineer
+
+*Jul 2021 – May 2023*
+
+- Developed backend services and event indexing for a multichain NFT marketplace supporting ERC-721 and ERC-1155.
+- Built NFT contracts and wallet integrations, including a staking contract suite with more than 300 tests and 95% coverage and event systems reused at seven or more events.
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Saemo</h3>
+      <p>An AI-assisted journaling product taken from initial planning to production across Android, iOS, and the web.</p>
+      <ul>
+        <li>Owned product planning, requirements, implementation, verification, store releases, and production operations while using AI throughout development.</li>
+        <li>Reached 1,000 users and a peak DAU of 190.</li>
+      </ul>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=us.saemo.app&amp;hl=ko">Google Play</a> ·
+        <a href="https://apps.apple.com/kr/app/%EC%84%B8%EB%AA%A8-saemo/id6758995699">App Store</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Minishell</h3>
+      <p>A Bash-like shell written in C to understand Unix and Linux system programming from a low level.</p>
+      <ul>
+        <li>Implemented command parsing, built-ins, environment management, and process execution with <code>fork</code> and <code>execve</code>.</li>
+        <li>Managed file descriptors directly for pipes and redirections, along with signals and process lifecycles.</li>
+      </ul>
+      <p><a href="https://github.com/sanchoco/Minishell">Source code</a></p>
+    </td>
+  </tr>
+</table>
+
+## Skills
+
+**Backend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white)
+
+**Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+
+**Blockchain**
+
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![EVM](https://img.shields.io/badge/EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Aptos](https://img.shields.io/badge/Aptos-000000?style=flat-square&logo=aptos&logoColor=white)
+![Move](https://img.shields.io/badge/Move-111827?style=flat-square)
+
+**Infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## Education
+
+| | |
+| --- | --- |
+| **Busan University of Foreign Studies** | B.S. in Software Convergence · 2021 |
+| **42 Seoul** | Core curriculum · 2020–2021 |
