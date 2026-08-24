@@ -11,50 +11,57 @@
 
 ---
 
-## Skills
-
-**Backend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white)
-
-**Data**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-
-**Blockchain**
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![EVM](https://img.shields.io/badge/EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Aptos](https://img.shields.io/badge/Aptos-000000?style=flat-square&logo=aptos&logoColor=white)
-![Move](https://img.shields.io/badge/Move-111827?style=flat-square)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logoColor=black)
-![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=flat-square&logoColor=white)
-
-**Infrastructure**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![AWS CDK](https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
 ## About
 
 Backend and blockchain engineer with five years of experience in transaction processing, data pipelines, DeFi, wallets, reward systems, and smart contracts. I mainly work with TypeScript and Node.js across EVM and Aptos.
 
-| **5 years** | **1M wallets** | **Hundreds of events/s** |
-| :---: | :---: | :---: |
-| Backend & blockchain engineering | RewardyWallet scale | KLAYswap indexer |
+## Skills
+
+<table>
+  <tr>
+    <td align="right"><strong>Backend</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" />
+      <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&amp;logo=typeorm&amp;logoColor=white" alt="TypeORM" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><strong>Data</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&amp;logo=rabbitmq&amp;logoColor=white" alt="RabbitMQ" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><strong>Blockchain</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&amp;logo=solidity&amp;logoColor=white" alt="Solidity" />
+      <img src="https://img.shields.io/badge/EVM-3C3C3D?style=flat-square&amp;logo=ethereum&amp;logoColor=white" alt="EVM" />
+      <img src="https://img.shields.io/badge/Aptos-000000?style=flat-square&amp;logo=aptos&amp;logoColor=white" alt="Aptos" />
+      <img src="https://img.shields.io/badge/Move-111827?style=flat-square" alt="Move" />
+      <img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&amp;logoColor=black" alt="Hardhat" />
+      <img src="https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=flat-square&amp;logoColor=white" alt="OpenZeppelin" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><strong>Infrastructure</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS" />
+      <img src="https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square&amp;logoColor=white" alt="AWS CDK" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+    </td>
+  </tr>
+</table>
 
 ## Experience
 
-### Chainwith — Backend Engineer
+### Chainwith — Backend and Smart Contract Engineer
 
 *Jan 2025 – Jul 2026*
 
