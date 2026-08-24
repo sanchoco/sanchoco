@@ -65,6 +65,8 @@ Backend and blockchain engineer with five years of experience in transaction pro
 
 *Jan 2025 – Jul 2026*
 
+**Project:** [RewardyWallet](https://www.rewardywallet.com/ko)
+
 - Migrated RewardyWallet from Kaia (EVM) to Aptos (Move) and launched the new version within two months.
 - Reworked a point system handling more than 100 writes per second with Redis write-back, Lua, and distributed locking; operated it for about a year without a recurrence of the previous outage issue.
 
@@ -72,15 +74,19 @@ Backend and blockchain engineer with five years of experience in transaction pro
 
 *May 2023 – Dec 2024*
 
-- Built APIs and indexers for [KLAYswap](https://klayswap.com), processing hundreds of blockchain transactions and events per second.
-- Reimplemented V2 and V3 swap calculations in TypeScript and designed a reusable indexer with recovery and batched database writes.
+**Projects:** [KLAYswap](https://klayswap.com) · [Fizzswap](https://fizzswap.io/)
+
+- Built APIs and indexers for KLAYswap, processing hundreds of blockchain transactions and events per second.
+- Reimplemented V2 and V3 swap calculations in TypeScript and added route search and caching for mixed-pool swaps.
 
 ### Fingerlabs — Backend and Smart Contract Engineer
 
 *Jul 2021 – May 2023*
 
-- Developed backend services and event indexing for a multichain NFT marketplace supporting ERC-721 and ERC-1155.
-- Built NFT contracts and wallet integrations, including a staking contract suite with more than 300 tests and 95% coverage and event systems reused at seven or more events.
+**Projects:** [FAVOR Station](https://station.favoralliance.io) · [Anipang Supporter Club](https://anipangsupporter.club) · [Xclusive NFT Marketplace](https://www.kaia.io/partners/xclusive) · [FAVORLET](https://docs.favorlet.io/)
+
+- Developed the Sunmiya Club NFT staking contracts for FAVOR Station with more than 300 tests and 95% coverage, and the NFT and minting contracts for Anipang Supporter Club.
+- Built backend services and event indexing for Xclusive's multichain ERC-721 and ERC-1155 marketplace, plus FAVORLET wallet integrations and event systems reused at seven or more events.
 
 ## Projects
 
