@@ -61,7 +61,7 @@ Backend and blockchain engineer with five years of experience in transaction pro
 
 ## Experience
 
-### Chainwith — Backend and Smart Contract Engineer
+### <sub><img src="./assets/companies/chainwith.png" alt="" width="18" height="18"></sub>&ensp;Chainwith — Backend and Smart Contract Engineer
 
 *Jan 2025 – Jul 2026*
 
@@ -70,7 +70,7 @@ Backend and blockchain engineer with five years of experience in transaction pro
 - Migrated RewardyWallet from Kaia (EVM) to Aptos (Move) and launched the new version within two months.
 - Reworked a point system handling more than 100 writes per second with Redis write-back, Lua, and distributed locking; operated it for about a year without a recurrence of the previous outage issue.
 
-### Ozys — Backend Engineer
+### <sub><img src="./assets/companies/ozys.png" alt="" width="18" height="18"></sub>&ensp;Ozys — Backend Engineer
 
 *May 2023 – Dec 2024*
 
@@ -79,7 +79,7 @@ Backend and blockchain engineer with five years of experience in transaction pro
 - Built APIs and indexers for KLAYswap, processing hundreds of blockchain transactions and events per second.
 - Reimplemented V2 and V3 swap calculations in TypeScript and added route search and caching for mixed-pool swaps.
 
-### Fingerlabs — Backend and Smart Contract Engineer
+### <sub><img src="./assets/companies/fingerlabs.png" alt="" width="18" height="18"></sub>&ensp;Fingerlabs — Backend and Smart Contract Engineer
 
 *Jul 2021 – May 2023*
 
