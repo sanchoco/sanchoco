@@ -59,6 +59,8 @@ Backend and blockchain engineer with five years of experience in transaction pro
   </tr>
 </table>
 
+**Certification** · [AWS Certified Solutions Architect – Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/) (SAA-C03)
+
 ## Experience
 
 ### <sub><img src="./assets/companies/chainwith.png" alt="" width="18" height="18"></sub>&ensp;Chainwith — Backend and Smart Contract Engineer
