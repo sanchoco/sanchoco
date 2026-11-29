@@ -1,6 +1,6 @@
 <div align="center">
   <h1>SangGyun Cho</h1>
-  <p><strong>Backend &amp; Blockchain Engineer</strong></p>
+  <p><strong>Backend, DevOps &amp; Blockchain Engineer</strong></p>
   <p>TypeScript · Node.js · EVM · Aptos</p>
   <p>
     <a href="mailto:jsg3600@naver.com"><img src="https://img.shields.io/badge/Email-jsg3600%40naver.com-334155?style=flat-square" alt="Email" /></a>
@@ -22,6 +22,7 @@ Backend and blockchain engineer with five years of experience in transaction pro
     <td align="right"><strong>Backend</strong></td>
     <td align="left">
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" />
       <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&amp;logo=typeorm&amp;logoColor=white" alt="TypeORM" />
@@ -41,17 +42,17 @@ Backend and blockchain engineer with five years of experience in transaction pro
     <td align="left">
       <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&amp;logo=solidity&amp;logoColor=white" alt="Solidity" />
       <img src="https://img.shields.io/badge/EVM-3C3C3D?style=flat-square&amp;logo=ethereum&amp;logoColor=white" alt="EVM" />
-      <img src="https://img.shields.io/badge/Aptos-000000?style=flat-square&amp;logo=aptos&amp;logoColor=white" alt="Aptos" />
-      <img src="https://img.shields.io/badge/Move-111827?style=flat-square" alt="Move" />
-      <img src="https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&amp;logoColor=black" alt="Hardhat" />
-      <img src="https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=flat-square&amp;logoColor=white" alt="OpenZeppelin" />
+      <img src="./assets/skills/aptos.svg" alt="Aptos" />
+      <img src="./assets/skills/move.svg" alt="Move" />
+      <img src="./assets/skills/hardhat.svg" alt="Hardhat" />
+      <img src="https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=flat-square&amp;logo=openzeppelin&amp;logoColor=white" alt="OpenZeppelin" />
     </td>
   </tr>
   <tr>
     <td align="right"><strong>Infrastructure</strong></td>
     <td align="left">
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square&amp;logoColor=white" alt="AWS CDK" />
+      <img src="./assets/skills/aws.svg" alt="AWS" />
+      <img src="./assets/skills/aws-cdk.svg" alt="AWS CDK" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
@@ -71,6 +72,7 @@ Backend and blockchain engineer with five years of experience in transaction pro
 
 - Migrated RewardyWallet from Kaia (EVM) to Aptos (Move) and launched the new version within two months.
 - Reworked a point system handling more than 100 writes per second with Redis write-back, Lua, and distributed locking; operated it for about a year without a recurrence of the previous outage issue.
+- Automated RewardyWallet deployments with AWS CodePipeline and CodeBuild, checking that database migrations were deployed before each server release.
 
 ### <sub><img src="./assets/companies/ozys.png" alt="" width="18" height="18"></sub>&ensp;Ozys — Backend Engineer
 
@@ -80,6 +82,7 @@ Backend and blockchain engineer with five years of experience in transaction pro
 
 - Built APIs and indexers for KLAYswap, processing hundreds of blockchain transactions and events per second.
 - Reimplemented V2 and V3 swap calculations in TypeScript and added route search and caching for mixed-pool swaps.
+- Wrote Helm charts for APIs, batch jobs, and indexers and managed their Kubernetes deployments with Argo CD.
 
 ### <sub><img src="./assets/companies/fingerlabs.png" alt="" width="18" height="18"></sub>&ensp;Fingerlabs — Backend and Smart Contract Engineer
 
@@ -89,6 +92,7 @@ Backend and blockchain engineer with five years of experience in transaction pro
 
 - Developed the Sunmiya Club NFT staking contracts for FAVOR Station with more than 300 tests and 95% coverage, and the NFT and minting contracts for Anipang Supporter Club.
 - Built backend services and event indexing for Xclusive's multichain ERC-721 and ERC-1155 marketplace, plus FAVORLET wallet integrations and event systems reused at seven or more events.
+- Migrated services from EC2 to Amazon ECS using AWS CDK and automated container builds and deployments with GitHub Actions.
 
 ## Projects
 
