@@ -1,7 +1,6 @@
 <div align="center">
   <h1>SangGyun Cho</h1>
   <p><strong>Backend, DevOps &amp; Blockchain Engineer</strong></p>
-  <p>TypeScript · Node.js · EVM · Aptos</p>
   <p>
     <a href="mailto:jsg3600@naver.com"><img src="https://img.shields.io/badge/Email-jsg3600%40naver.com-334155?style=flat-square" alt="Email" /></a>
     <a href="https://github.com/sanchoco"><img src="https://img.shields.io/badge/GitHub-sanchoco-181717?style=flat-square&amp;logo=github" alt="GitHub" /></a>
@@ -13,7 +12,7 @@
 
 ## About
 
-Backend and blockchain engineer with five years of experience in transaction processing, data pipelines, DeFi, wallets, reward systems, and smart contracts. I mainly work with TypeScript and Node.js across EVM and Aptos.
+I have five years of experience building and running backend services, including transaction APIs and blockchain data pipelines. My DevOps work includes automating deployments on AWS and managing Kubernetes releases with Helm and Argo CD.
 
 ## Skills
 
@@ -58,9 +57,25 @@ Backend and blockchain engineer with five years of experience in transaction pro
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
     </td>
   </tr>
+  <tr>
+    <td align="right"><strong>AI</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Ollama-262626?style=flat-square&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/RAG-475569?style=flat-square" alt="Retrieval-augmented generation (RAG)" />
+    </td>
+  </tr>
 </table>
 
-**Certification** · [AWS Certified Solutions Architect – Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/) (SAA-C03)
+## Certifications
+
+<p>
+  <img align="left" width="76" height="76" src="./assets/certifications/aws-solutions-architect-associate.png" alt="" />
+  <strong><a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/">AWS Certified Solutions Architect – Associate</a></strong><br />
+  <sub>SAA-C03 · Earned November 2026</sub><br />
+  Designing secure, resilient AWS systems and balancing performance with cost.
+</p>
+<br clear="left" />
 
 ## Experience
 
